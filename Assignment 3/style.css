@@ -27,7 +27,11 @@ h1 {
 .card {
   width: 22%;
   float: left;
-  background: linear-gradient(145deg,rgba(255, 255, 255, 1) 0%, rgba(229, 231, 235, 1) 100%);
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 1) 0%,
+    rgba(229, 231, 235, 1) 100%
+  );
   color: 111827;
   margin-right: 4%;
   padding: 25px;
@@ -74,7 +78,11 @@ h1 {
   clear: both;
   margin-top: 60px;
   padding: 25px;
-  background: linear-gradient(145deg,rgba(255, 255, 255, 1) 0%, rgba(229, 231, 235, 1) 100%);
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 1) 0%,
+    rgba(229, 231, 235, 1) 100%
+  );
   color: #111827;
   border-radius: 15px;
 }
